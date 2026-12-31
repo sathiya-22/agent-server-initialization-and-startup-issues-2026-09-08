@@ -1,0 +1,1 @@
+- 2026-12-31: Added comprehensive unit tests for liveness and readiness health check endpoints to ensure reliable initialization state transitions.
